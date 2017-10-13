@@ -1,4 +1,4 @@
-Welcom to Page Rizky Ramadhan Wiki
+Welcome to Page Rizky Ramadhan Wiki
 I'm From indonesia
 introduce my name rizky ramadhan
 my nickname is iki
